@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://pdfblast.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://pdfblast.com/merge-pdf/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfblast.com/split-pdf/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfblast.com/compress-pdf/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfblast.com/sign-pdf/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfblast.com/pdf-to-word/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfblast.com/word-to-pdf/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://pdfblast.com/image-to-pdf/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfblast.com/pdf-to-jpg/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfblast.com/protect-pdf/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfblast.com/rotate-pdf/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://pdfblast.com/remove-pages/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfblast.com/extract-pages/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfblast.com/watermark-pdf/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfblast.com/strip-metadata/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://pdfblast.com/hwp-to-pdf/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+</urlset>
